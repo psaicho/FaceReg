@@ -1,0 +1,8 @@
+database_path: data/facereg.sqlite3
+camera_source: 0
+camera_id: local-camera
+model_version: arcface-deepface-mvp
+thresholds:
+  recognized: 0.45
+  low_confidence: 0.30
+  uncertain: 0.18
